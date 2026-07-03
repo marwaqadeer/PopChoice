@@ -1,6 +1,6 @@
-PopChoice - AI Movie Recommender
+# PopChoice - AI Movie Recommender
 
-Overview
+## Overview
 
 PopChoice is an AI-powered movie recommendation app built with React, OpenRouter, and Supabase.
 
@@ -13,7 +13,9 @@ Users enter:
 
 The application generates embeddings from user preferences, performs semantic vector search using supabase, and recommends the most relevant movie along with an AI-generated explanation.
 
-Technologies Used
+---
+
+## 🛠 Technologies Used
 
 - React
 - Vite
@@ -22,10 +24,13 @@ Technologies Used
 - pgvector
 - JavaScript
 
-Setup Instructions
+---
 
-Clone the repository
+## ⚙️ Setup Instructions
 
+### Clone the repository
+
+```bash
 git clone YOUR_GITHUB_REPO_LINK
 
 Install dependencies
@@ -62,3 +67,4 @@ Reflection
 One challange during this project was setting up Supabase vector search and connecting it with OpenRouter embeddings. Another challenge was handling environment variables correctly when running scripts outside Vite.
 
 I solved these issues by updating the project configuration, adding dotenv support, and testing each step separately. Through this project, I learned how semantic search works, how vector embeddings can be stored in a database, and how AI can be combined with React applications to create personalized recommendations.
+```
