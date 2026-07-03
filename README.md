@@ -50,6 +50,9 @@ VITE_SUPABASE_ANON_KEY=your_supabase_anon_key
 Run the application
 
 npm run dev
+```
+
+---
 
 ## Screenshots
 
@@ -67,4 +70,7 @@ Reflection
 One challange during this project was setting up Supabase vector search and connecting it with OpenRouter embeddings. Another challenge was handling environment variables correctly when running scripts outside Vite.
 
 I solved these issues by updating the project configuration, adding dotenv support, and testing each step separately. Through this project, I learned how semantic search works, how vector embeddings can be stored in a database, and how AI can be combined with React applications to create personalized recommendations.
+
+```
+
 ```
